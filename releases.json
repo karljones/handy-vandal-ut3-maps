@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/karljones/handy-vandal-ut3-maps",
+  "releases": [
+    {
+      "id": "Kandor",
+      "map_name": "VNDL-Kandor",
+      "friendly_name": "Kandor",
+      "version": "1.0.0",
+      "tag": "VNDL-Kandor-v1.0.0",
+      "asset_name": "VNDL-Kandor-1.0.0.zip",
+      "size_bytes": 24423609,
+      "sha256": "5993b20528570c0e8b7d876a0ee06559991c2c5fb2e3af3bd95043815ab75f9b",
+      "download_url": "https://github.com/karljones/handy-vandal-ut3-maps/releases/download/VNDL-Kandor-v1.0.0/VNDL-Kandor-1.0.0.zip",
+      "released_at": "2026-12-31"
+    }
+  ]
+}

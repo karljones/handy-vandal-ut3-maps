@@ -1,0 +1,10 @@
+# Keep binary archives in GitHub Releases, never in Git history
+*.zip
+*.7z
+*.rar
+*.u
+*.upk
+*.ut3
+*.tmp
+__pycache__/
+.DS_Store
